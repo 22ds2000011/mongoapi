@@ -1,0 +1,13 @@
+gitignore
+
+anand/
+
+__pycache__/
+
+anand.ipynb
+
+.env
+
+.DS_Store
+
+.python-version
